@@ -1,5 +1,10 @@
 <!-- NEWS.md is maintained by https://cynkra.github.io/fledge, do not edit -->
 
+# hcc 0.0.0.9087 (2026-11-20)
+
+* updated to S7 1.0.0
+
+
 # hcc 0.0.0.9086 (2026-10-24)
 
 * parsing 837P Details segments
