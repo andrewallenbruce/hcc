@@ -250,15 +250,12 @@ parse_date_time <- function(date, time) {
 #' parse_DTM_RD8("20200202-20200402")
 #' @noRd
 parse_DTM_RD8 <- function(x) {
-  if (!rlang::has_length(x, 1L)) {
-    cli::cli_abort("Must have length 1")
-  }
-
-  if (charr::str_length(x) == 17L && charr::str_sub(x, 9L, 9L) == "-") {
+  if (!length(x)) {
+    parse_date_range(NA_Date_, NA_Date_)
+  } else {
     x <- charr::str_split_1(x, "-")
-    return(parse_date_range(x[1], x[2]))
+    parse_date_range(x[1], x[2])
   }
-  NA_Date_
 }
 
 #' @noRd
