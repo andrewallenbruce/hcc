@@ -110,7 +110,7 @@ RAFResult(service_data = list(ServiceData(), ServiceData()))
 #>  @ model_name             : chr(0) 
 #>  @ version                : chr(0) 
 #>  @ diagnosis_codes        : chr(0) 
-#>  @ service_data           :List of 2
+#>  @ service_data           : List of 2
 #>  .. $ : <hcc::ServiceData>
 #>  ..  ..@ service_date           : 'Date' num(0) 
 #>  ..  ..@ claim_id               : chr(0) 

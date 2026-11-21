@@ -61,7 +61,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "12345678"
 #>  .. @ NPE: chr [1:4] "PE" "MANAGED CARE" "FI" "123456789"
 #>  .. @ NPR: chr [1:2] "PR" "CHILD HEALTH PLUS"
-#>  @ Entity :List of 2
+#>  @ Entity : List of 2
 #>  .. $ :List of 3
 #>  ..  ..$ :List of 1
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2L" "24" ...
@@ -98,7 +98,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "12345678"
 #>  .. @ NPE: chr [1:4] "PE" NA "FI" "123456789"
 #>  .. @ NPR: chr [1:7] "PR" "BASIC HEALTH PLAN" ...
-#>  @ Entity :List of 1
+#>  @ Entity : List of 1
 #>  .. $ :List of 2
 #>  ..  ..$ :List of 2
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2J" "EI" ...
@@ -127,7 +127,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "12345678"
 #>  .. @ NPE: chr [1:4] "PE" "MANAGED CARE" "FI" "123456789"
 #>  .. @ NPR: chr [1:4] "PR" "NYSDOH" "FI" "141797357"
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 4
 #>  ..  ..$ :List of 1
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2L" "24" ...
@@ -171,7 +171,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "12345678"
 #>  .. @ NPE: chr [1:4] "PE" "MANAGED CARE" "FI" "123456789"
 #>  .. @ NPR: chr [1:9] "PR" "NYSDOH" "FI" "141797357" ...
-#>  @ Entity :List of 2
+#>  @ Entity : List of 2
 #>  .. $ :List of 3
 #>  ..  ..$ :List of 1
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2L" "24" ...
@@ -205,7 +205,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "12345"
 #>  .. @ NPE: chr [1:4] "PE" "DEF HEALTH CARE INC." "FI" "012222222"
 #>  .. @ NPR: chr [1:4] "PR" "ABC PLASTICS" "FI" "123456789"
-#>  @ Entity :List of 1
+#>  @ Entity : List of 1
 #>  .. $ :List of 3
 #>  ..  ..$ :List of 1
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2L" "FI" ...
@@ -235,7 +235,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "0000245023"
 #>  .. @ NPE: chr [1:6] "PE" "TEST PAYEE ORGANIZATION" "123 TEST STREET" ...
 #>  .. @ NPR: chr [1:6] "PR" "TEST PAYER AGENCY" "123 TEST STREET" "TESTCITY" ...
-#>  @ Entity :List of 12
+#>  @ Entity : List of 12
 #>  .. $ :List of 2
 #>  ..  ..$ :List of 2
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2J" "EI" ...
@@ -379,7 +379,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "0000245023"
 #>  .. @ NPE: chr [1:6] "PE" "TEST PAYEE ORGANIZATION" "123 TEST STREET" ...
 #>  .. @ NPR: chr [1:6] "PR" "TEST PAYER AGENCY" "123 TEST STREET" "TESTCITY" ...
-#>  @ Entity :List of 13
+#>  @ Entity : List of 13
 #>  .. $ :List of 3
 #>  ..  ..$ :List of 2
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2J" "EI" ...
@@ -597,7 +597,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "0000245023"
 #>  .. @ NPE: chr [1:6] "PE" "TEST PAYEE ORGANIZATION" "123 TEST STREET" ...
 #>  .. @ NPR: chr [1:6] "PR" "TEST PAYER AGENCY" "123 TEST STREET" "TESTCITY" ...
-#>  @ Entity :List of 93
+#>  @ Entity : List of 93
 #>  .. $ :List of 3
 #>  ..  ..$ :List of 2
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2J" "EI" ...
@@ -2108,7 +2108,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "0000245023"
 #>  .. @ NPE: chr [1:6] "PE" "TEST PAYEE ORGANIZATION" "123 TEST STREET" ...
 #>  .. @ NPR: chr [1:6] "PR" "TEST PAYER AGENCY" "123 TEST STREET" "TESTCITY" ...
-#>  @ Entity :List of 10
+#>  @ Entity : List of 10
 #>  .. $ :List of 2
 #>  ..  ..$ :List of 2
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2J" "EI" ...
@@ -2238,7 +2238,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ REF: chr [1:2] "14" "0000245023"
 #>  .. @ NPE: chr [1:6] "PE" "TEST PAYEE ORGANIZATION" "123 TEST STREET" ...
 #>  .. @ NPR: chr [1:6] "PR" "TEST PAYER AGENCY" "123 TEST STREET" "TESTCITY" ...
-#>  @ Entity :List of 81
+#>  @ Entity : List of 81
 #>  .. $ :List of 2
 #>  ..  ..$ :List of 2
 #>  ..  .. ..$ : chr [1:5] "ENT" "1" "2J" "EI" ...
@@ -3147,7 +3147,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "NATIONAL EAST" "FI" "121231244"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 6
 #>  ..  ..$ :List of 6
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3212,7 +3212,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "NATIONAL EAST" "FI" "121231244"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 6
 #>  ..  ..$ :List of 6
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3278,7 +3278,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "NATIONAL" "FI" "121231233"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 3
 #>  ..  ..$ :List of 6
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3331,7 +3331,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "BATA INSURANCE CO." "FI" "012222222"
 #>  .. @ NRM: chr [1:4] "RM" "GOVERNMENT AGENCY" "58" "123ABC"
 #>  .. @ PER: chr NA
-#>  @ Entity :List of 4
+#>  @ Entity : List of 4
 #>  .. $ :List of 2
 #>  ..  ..$ :List of 5
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3392,7 +3392,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "NATIONAL" "FI" "121231233"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 4
 #>  ..  ..$ :List of 6
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3451,7 +3451,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "NATIONAL" "FI" "121231233"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 2
+#>  @ Entity : List of 2
 #>  .. $ :List of 4
 #>  ..  ..$ :List of 6
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3504,7 +3504,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "USINS" "FI" "121231234"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 2
 #>  ..  ..$ :List of 7
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3553,7 +3553,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "USINS" "FI" "121231234"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 2
 #>  ..  ..$ :List of 7
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3602,7 +3602,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "NATIONAL" "FI" "121231233"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 6
 #>  ..  ..$ :List of 6
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3667,7 +3667,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "NATIONAL" "FI" "121231233"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 2
+#>  @ Entity : List of 2
 #>  .. $ :List of 6
 #>  ..  ..$ :List of 6
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3726,7 +3726,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "NATIONAL" "FI" "121231233"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 4
 #>  ..  ..$ :List of 6
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3785,7 +3785,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "NATIONAL" "FI" "121231233"
 #>  .. @ NRM: chr [1:4] "RM" "CMS" "58" "CMS"
 #>  .. @ PER: chr [1:6] "IC" "EXCHANGE OPERATIONS CENTER" "EM" ...
-#>  @ Entity :List of 3
+#>  @ Entity : List of 3
 #>  .. $ :List of 4
 #>  ..  ..$ :List of 6
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -3845,7 +3845,7 @@ edi_parse(x12_EX$`820`)
 #>  .. @ NPE: chr [1:4] "PE" "BATA INSURANCE CO." "FI" "012222222"
 #>  .. @ NRM: chr [1:4] "RM" "GOVERNMENT AGENCY" "58" "123ABC"
 #>  .. @ PER: chr NA
-#>  @ Entity :List of 4
+#>  @ Entity : List of 4
 #>  .. $ :List of 2
 #>  ..  ..$ :List of 5
 #>  ..  .. ..$ : chr [1:2] "ENT" "1"
@@ -4044,7 +4044,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "JANE DOE" "TE" "9005555555"
 #>  .. @ N40: chr [1:9] "40" "2" "MEDICARE" NA NA NA NA "46" "00120"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 5
+#>  @ Claims : List of 5
 #>  .. $ :List of 7
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "203BA0200N"
@@ -4104,7 +4104,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "JANE DOE" "TE" "1112223333"
 #>  .. @ N40: chr [1:9] "40" "2" "TRICARE" NA NA NA NA "46" "99999"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 8
+#>  @ Claims : List of 8
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "282N00000X"
@@ -4172,7 +4172,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "SUBMITTER CONTACT INFO" "TE" "8001231234"
 #>  .. @ N40: chr [1:9] "40" "2" "LOCAL INSURANCE COMPANY" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 6
+#>  @ Claims : List of 6
 #>  .. $ :List of 5
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "GOOD HEALTH HOSPITAL" ...
@@ -4238,7 +4238,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "SUBMITTER CONTACT INFO" "TE" "8001231234"
 #>  .. @ N40: chr [1:9] "40" "2" "CONSERVATIVE INSURANCE" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 4
+#>  @ Claims : List of 4
 #>  .. $ :List of 5
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "LOCAL HOSPITAL" ...
@@ -4285,7 +4285,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "KATE CASEY" "TE" "7152569877"
 #>  .. @ N40: chr [1:9] "40" "2" "HEISMAN INSURANCE COMPANY" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 8
+#>  @ Claims : List of 8
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "203BA0200N"
@@ -4348,7 +4348,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "JANE DOE" "TE" "9005555555"
 #>  .. @ N40: chr [1:9] "40" "2" "MEDICARE" NA NA NA NA "46" "00120"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 5
+#>  @ Claims : List of 5
 #>  .. $ :List of 7
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "203BA0200N"
@@ -4408,7 +4408,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" ...
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 7
+#>  @ Claims : List of 7
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "NATIONAL BIRTH CENTERS INC" ...
@@ -4471,7 +4471,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "OptimaFourSight" NA NA NA NA "XX" ...
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 6
+#>  @ Claims : List of 6
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "HSA PORT ARTHUR, LLC" ...
@@ -4526,7 +4526,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "AntidoteGoldSafeGuard0TopRx" NA NA NA NA ...
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 6
+#>  @ Claims : List of 6
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "COMMUNITY BIRTH GROUP" ...
@@ -4580,7 +4580,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "MOLINAHEALTHCARE" NA NA NA NA "XX" ...
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 5
+#>  @ Claims : List of 5
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "MARYVIEW HOSPITAL LLC" ...
@@ -4632,7 +4632,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "HighDeductibleHealthPlanHSA30" NA NA NA NA ...
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 4
+#>  @ Claims : List of 4
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "HSA ST. JOSEPH, LLC" ...
@@ -4681,7 +4681,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" ...
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 7
+#>  @ Claims : List of 7
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "NATIONAL BIRTH CENTERS INC" ...
@@ -4743,7 +4743,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "EHB2015IPLAELIC" NA NA NA NA "XX" ...
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 8
+#>  @ Claims : List of 8
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "OKEECHOBEE HOSPITAL, INC." ...
@@ -4810,7 +4810,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "HSA2000_10A1" NA NA NA NA "XX" "39424OR071"
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 7
+#>  @ Claims : List of 7
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "ELMHURST MEMORIAL HOSPITAL" ...
@@ -4871,7 +4871,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "SimplyBluePPOwithabortioncoverage" NA NA NA ...
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 7
+#>  @ Claims : List of 7
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "GUTHRIE CORTLAND MEDICAL CENTER" ...
@@ -4930,7 +4930,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "HMOOffExchangeRegion7" NA NA NA NA "XX" ...
 #>  .. @ P40: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
-#>  @ Claims :List of 7
+#>  @ Claims : List of 7
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "HCA HEALTH SERVICES OF TENNESSEE, INC." ...
@@ -4996,7 +4996,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:6] "IC" "JERRY" "TE" "3055552222" "EX" "231"
 #>  .. @ N40: chr [1:9] "40" "2" "KEY INSURANCE COMPANY" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 8
+#>  @ Claims : List of 8
 #>  .. $ :List of 9
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "203BF0100Y"
@@ -5058,7 +5058,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "Bud Holly" "TE" "8017268899"
 #>  .. @ N40: chr [1:9] "40" "2" "XYZ Receiver" NA NA NA NA "46" "369852758"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 5
+#>  @ Claims : List of 5
 #>  .. $ :List of 5
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "Associates in Medicine" ...
@@ -5106,7 +5106,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "SUBMITTER CONTACT INFO" "TE" "8001231234"
 #>  .. @ N40: chr [1:9] "40" "2" "EXTRA HEALTHY INSURANCE" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 5
+#>  @ Claims : List of 5
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "HAPPY DOCTORS GROUP PRACTICE" ...
@@ -5160,7 +5160,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "SUBMITTER CONTACT INFO" "TE" "8001231234"
 #>  .. @ N40: chr [1:9] "40" "2" "CONSERVATIVE INSURANCE" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 5
+#>  @ Claims : List of 5
 #>  .. $ :List of 5
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "EMERGENCY PHYSICIANS GROUP" ...
@@ -5216,7 +5216,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:6] "IC" "JERRY" "TE" "3055552222" "EX" "231"
 #>  .. @ N40: chr [1:9] "40" "2" "KEY INSURANCE COMPANY" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 8
+#>  @ Claims : List of 8
 #>  .. $ :List of 9
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "203BF0100Y"
@@ -5278,7 +5278,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:6] "IC" "JERRY" "TE" "3055552222" "EX" "231"
 #>  .. @ N40: chr [1:9] "40" "2" "AHLIC" NA NA NA NA "46" "66783JJT"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 7
+#>  @ Claims : List of 7
 #>  .. $ :List of 9
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "203BF0100Y"
@@ -5338,7 +5338,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "JERRY" "TE" "3055552222"
 #>  .. @ N40: chr [1:9] "40" "2" "XYZ REPRICER" NA NA NA NA "46" "66783JJT"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 7
+#>  @ Claims : List of 7
 #>  .. $ :List of 9
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "1" "KILDARE" ...
@@ -5409,7 +5409,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "SUE" "TE" "8005558888"
 #>  .. @ N40: chr [1:9] "40" "2" "MEDICARE PENNSYLVANIA" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 4
+#>  @ Claims : List of 4
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "SPECIALISTS" ...
@@ -5468,7 +5468,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "LISA SMITH" "TE" "3037752536"
 #>  .. @ N40: chr [1:9] "40" "2" "MEDICARE B" NA NA NA NA "46" "123245"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 7
+#>  @ Claims : List of 7
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "3416L0300X"
@@ -5539,7 +5539,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "KATHY SMITH" "TE" "4105558888"
 #>  .. @ N40: chr [1:9] "40" "2" "MEDICARE PART B MARYLAND" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 4
+#>  @ Claims : List of 4
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "1" "GREENE" ...
@@ -5584,7 +5584,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:6] "IC" "BONNIE" "TE" "8125551111" "EM" ...
 #>  .. @ N40: chr [1:9] "40" "2" "DMERC CARRIER" NA NA NA NA "46" "99999"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 5
+#>  @ Claims : List of 5
 #>  .. $ :List of 5
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "OXYGEN SUPPLY COMPANY" ...
@@ -5667,7 +5667,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "JANE" "TE" "2225551111"
 #>  .. @ N40: chr [1:9] "40" "2" "DMERC CARRIER" NA NA NA NA "46" "99999"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 4
+#>  @ Claims : List of 4
 #>  .. $ :List of 6
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "XYZ WHEELCHAIR INC" ...
@@ -5726,7 +5726,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:6] "IC" "NINA" "TE" "6155551212" "EX" "911"
 #>  .. @ N40: chr [1:9] "40" "2" "ABC PAYER" NA NA NA NA "46" "05440"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 4
+#>  @ Claims : List of 4
 #>  .. $ :List of 5
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "PROVIDER MEDICAL GROUP" ...
@@ -5771,7 +5771,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:6] "IC" "JERRY" "TE" "3055552222" "EX" "231"
 #>  .. @ N40: chr [1:9] "40" "2" "KEY INSURANCE COMPANY" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 8
+#>  @ Claims : List of 8
 #>  .. $ :List of 9
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "203BF0100Y"
@@ -5833,7 +5833,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:6] "IC" "JERRY" "TE" "3055552222" "EX" "231"
 #>  .. @ N40: chr [1:9] "40" "2" "KEY INSURANCE COMPANY" NA NA NA NA "46" ...
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 5
+#>  @ Claims : List of 5
 #>  .. $ :List of 9
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:4] "PRV" "BI" "PXC" "203BF0100Y"
@@ -5891,7 +5891,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:6] "IC" "CLEARINGHOUSE CLIENT SERVICES" "TE" "5555550000" ...
 #>  .. @ N40: chr [1:9] "40" "2" "123456789" NA NA NA NA "46" "CHPWA"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 20
+#>  @ Claims : List of 20
 #>  .. $ :List of 9
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "BH CLINIC OF VANCOUVER" ...
@@ -6094,7 +6094,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "CONTACT NAME" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "RECEIVER NAME" NA NA NA NA "46" "67890"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 3
+#>  @ Claims : List of 3
 #>  .. $ :List of 5
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "BILLING PROVIDER" ...
@@ -6134,7 +6134,7 @@ edi_parse(x12_EX$`837`)
 #>  .. @ P41: chr [1:4] "IC" "TEST CONTACT" "TE" "5555550000"
 #>  .. @ N40: chr [1:9] "40" "2" "RECEIVER NAME" NA NA NA NA "46" "67890"
 #>  .. @ P40: chr NA
-#>  @ Claims :List of 16
+#>  @ Claims : List of 16
 #>  .. $ :List of 5
 #>  ..  ..$ : chr [1:5] "HL" "1" NA "20" ...
 #>  ..  ..$ : chr [1:10] "NM1" "85" "2" "BILLING PROVIDER" ...

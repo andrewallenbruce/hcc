@@ -39,7 +39,7 @@ diagnostics(hcc = c(17:19, 85L), model = "C24")
 #> <hcc::DiagnosticCategories>
 #>  @ model   : chr "CMS-HCC Model V24"
 #>  @ hcc     : int [1:4] 17 18 19 85
-#>  @ category:List of 10
+#>  @ category: List of 10
 #>  .. $ CANCER                   : int 0
 #>  .. $ DIABETES                 : int 1
 #>  .. $ CARD_RESP_FAIL           : int 0
