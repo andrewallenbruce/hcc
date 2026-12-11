@@ -1,5 +1,10 @@
 <!-- NEWS.md is maintained by https://cynkra.github.io/fledge, do not edit -->
 
+# hcc 0.0.0.9088 (2026-12-11)
+
+* bumped `S7` & `vctrs` versions
+
+
 # hcc 0.0.0.9087 (2026-11-20)
 
 * updated to S7 1.0.0
